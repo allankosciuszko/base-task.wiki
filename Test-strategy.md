@@ -5,9 +5,9 @@
 - more than 1 window opened  on the same draft 
 - drafts with local attachments ?
 - all fields/parameters of message saved ?
-   - cc, many 
-   - bcc, many
-   - tags, many
+   - cc x many 
+   - bcc x many
+   - tags x many
 - check timezones vs expiration times - if saved just before flight to Sydney after arrival and sync of local time on laptop,  will e-mail be restored ? 
 - different languages encodings - be sure if can save and restore correctly email content  in various languages  ?
 - saving/restoring drafts for different contacts
@@ -43,7 +43,7 @@
 	- case with attachments
 	- case with no attachments
 
-### UI Reliablity tests
+### UI reliability tests
 - option 2 
  - how browsers behave if backend:
 		- is slow
