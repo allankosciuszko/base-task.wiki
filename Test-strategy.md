@@ -17,8 +17,8 @@
 - option 1
 	- cache objects cleared after e-mail sent?
 	- how handle local attachments?
-	- situation when we exceed local storage limit ?
-	- situation when browser doesn't support local storage.
+	- a situation when we exceed local storage limit?
+	- a situation when a browser doesn't support local storage.
 
 - option 2
 	- db entries expiration
@@ -40,8 +40,8 @@
 
 ### Performance tests
 - option2 
-	- case with attachments
-	- case with no attachments
+	- a case with attachments
+	- a case with no attachments
 
 ### UI reliability tests
 - option 2 
