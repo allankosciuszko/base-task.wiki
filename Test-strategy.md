@@ -56,7 +56,7 @@
 	- check limits of max uploading file e.g ``upload_max_filesize`` on Nginx
 	- check headers returned by backend e.g. cache-control - affects often IE browsers 
 	- does our infrastructure scale backend instances when required ?
-	
+	- geolocation tests ?  - because possible DNS glitches
 
 ### Security tests 
 - option 1
