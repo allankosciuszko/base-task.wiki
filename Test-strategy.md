@@ -13,6 +13,7 @@
 - saving/restoring drafts for different contacts
 - saved notification - check date/time format for different regional settings
 - supported languages? - Should notification messages be translated? 
+- logout/login and continue draft 
 
 - option 1
 	- cache objects cleared after e-mail sent?
