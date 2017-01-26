@@ -3,16 +3,16 @@
 
 ### Functional tests
 - more than 1 window opened  on the same draft 
-- drafts with local attachments ?
-- all fields/parameters of message saved ?
+- drafts with local attachments?
+- all fields/parameters of a message saved?
    - cc x many 
    - bcc x many
    - tags x many
-- check timezones vs expiration times - if saved just before flight to Sydney after arrival and sync of local time on laptop,  will e-mail be restored ? 
-- different languages encodings - be sure if can save and restore correctly email content  in various languages  ?
+- check timezones vs expiration times - if saved just before a flight to Sydney after arrival and sync of local time on a laptop,  will e-mail be restored? 
+- different languages encodings - be sure if can save and restore correctly email content in various languages?
 - saving/restoring drafts for different contacts
 - saved notification - check date/time format for different regional settings
-- supported languages ? - notification messages should be translated ? 
+- supported languages? - Should notification messages be translated? 
 
 - option 1
 	- cache objects cleared after e-mail sent?
@@ -60,7 +60,7 @@
 
 ### Security tests 
 - option 1
-	- 	XSS - is it possible to save JS code and execute it when restoring ?
+	- 	XSS - is it possible to save JS code and execute it when restoring?
 - option 2 
 	- check if backend endpoint requires authorization
 	- check if only HTTPS enabled for endpoint
